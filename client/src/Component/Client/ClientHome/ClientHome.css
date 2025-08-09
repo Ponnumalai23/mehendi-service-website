@@ -1,0 +1,90 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 500px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background Slideshow Container */
+.background-slideshow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 300%; /* Expands to accommodate all images */
+  height: 100%;
+  display: flex;
+  animation: slideShow 18s linear infinite; /* Adjust speed for smoother effect */
+}
+
+/* Individual background images */
+.background-slideshow div {
+  flex: 1;
+  background-size: cover;
+  background-position: center;
+  transition: transform 1s ease-in-out;  
+}
+
+/* Assigning images */
+.bg1 { background-image: url('./Images/Finger Mehndi.jpg'); }
+.bg2 { background-image: url('./Images/mandala.jpg'); }
+.bg3 { background-image: url('./Images/pakistani.jpg'); }
+
+ 
+@keyframes slideShow {
+  0% { transform: translateX(0); }
+  33% { transform: translateX(-100%); }
+  66% { transform: translateX(-200%); }
+  100% { transform: translateX(0); }
+}
+
+/* Ensure text and button stay above the background */
+.blockquote-footer, .home-title, .explore-button {
+  position: relative;
+  z-index: 1;
+}
+
+.blockquote-footer {
+  font-weight: bold;
+  font-size: 15px;
+  color: white;
+}
+
+.home-title {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+/* Explore Button */
+.explore-button {
+  padding: 12px 12px;
+  font-size: 1.1rem;
+  color: #fff;
+  background-color: rgba(0, 80, 158, 0.8);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.explore-button:hover {
+  background-color: rgba(0, 51, 102, 0.9);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .home-title {
+    font-size: 2.5rem;
+  }
+  
+  .explore-button {
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+}

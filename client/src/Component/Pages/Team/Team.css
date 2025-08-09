@@ -1,0 +1,115 @@
+.team-section {
+  text-align: center;
+  padding: 50px 20px;
+  background: #f5f5f5;
+}
+
+.team-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.team-text {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.team-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.team-profile {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+ 
+}
+
+.team-card {
+  width: 250px;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding-bottom: 15px;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+.team-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px 15px 0 0;
+  border: 3px solid #ddd;
+}
+
+.team-card .view-icon {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: white;
+  border-radius: 50%;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.team-card .experience {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.team-card h3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #222;
+  margin-top: 10px;
+}
+
+.team-card .role {
+  font-size: 16px;
+  color: #b70058;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.team-card .details {
+  font-size: 14px;
+  color: #666;
+}
+
+.team-card .rating {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: #ff9800;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.team-card .rating i {
+  color: #ff9800;
+  margin-left: 5px;
+}

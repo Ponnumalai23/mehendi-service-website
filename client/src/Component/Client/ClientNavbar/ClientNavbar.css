@@ -1,0 +1,217 @@
+.clientnavbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: sticky;  
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background-color: #99BD05;
+}
+
+.navbar-logo {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.navbar-logo img {
+    height: 50px;
+    margin-right: 10px;
+}
+
+.navbar-title {
+    color: black;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-right: 100px;
+}
+
+.clientnavbar-list {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex-grow: 1;
+}
+
+.clientnavbar-list li {
+    margin-left: 20px;
+    cursor: pointer; /* Ensures it's clickable */
+    padding: 10px 15px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: background-color 0.3s, color 0.3s;
+    color: black;
+    border-radius: 5px;
+}
+
+.clientnavbar-list li a, 
+.clientnavbar-list li {
+    text-decoration: none;
+    display: block;
+    color: black;
+}
+
+.clientnavbar-list li:hover {
+    background-color: #00509e;
+    color: white;
+}
+
+/* Right-side icons */
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Notification Icon */
+.notification-container {
+    position: relative;
+    cursor: pointer;
+}
+
+.notification-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+.notification-dropdown {
+    position: absolute;
+    top: 40px;
+    right: 0;
+    background: white;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    width: 200px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+}
+
+.notification-dropdown ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.notification-dropdown ul li {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.notification-dropdown ul li:hover {
+    background-color: #f1f1f1;
+}
+
+/* Profile Dropdown */
+.profile-container {
+    position: relative;
+    cursor: pointer;
+}
+
+.profile-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 40px;
+    right: 0;
+    background: white;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    width: 150px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+}
+
+.dropdown-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-menu ul li {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.dropdown-menu ul li:hover {
+    background-color: #f1f1f1;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .clientnavbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar-title {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    .clientnavbar-list {
+        flex-direction: column;
+        background-color: #003366;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        text-align: center;
+        display: none;
+    }
+
+    .clientnavbar.active .clientnavbar-list {
+        display: flex;
+    }
+
+    .clientnavbar-list li {
+        margin: 10px 0;
+    }
+
+    .clientnavbar-list li a {
+        color: white;
+        display: block;
+    }
+
+    .navbar-right {
+        margin-top: 10px;
+    }
+}
+.notification-container {
+    position: relative;
+    cursor: pointer;
+}
+
+.notification-icon {
+    width: 30px;
+    height: 30px;
+}
+
+.notification-count {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: red;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 3px 7px;
+    border-radius: 50%;
+}

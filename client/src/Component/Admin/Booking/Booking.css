@@ -1,0 +1,63 @@
+.booking--container {
+  width: 90%;
+  margin: auto;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #007bff;
+  color: white;
+}
+
+button {
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button.accept {
+  background-color: green;
+  color: white;
+}
+
+button.cancel {
+  background-color: red;
+  color: white;
+}
+.icon {
+  cursor: pointer;
+  font-size: 20px;
+  margin: 0 10px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.icon.accept {
+  color: green;
+}
+
+.icon.cancel {
+  color: red;
+  background-color: none;
+}
+
+.icon:hover {
+  transform: scale(1.2);
+}

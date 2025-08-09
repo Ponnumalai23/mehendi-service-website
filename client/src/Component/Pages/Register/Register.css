@@ -1,0 +1,124 @@
+ 
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(to right, #f8f9fa, #e3f2fd);  
+  padding: 20px;
+  gap: 40px;
+}
+
+ 
+.register-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 500px;
+}
+
+.register-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 🔹 Right Form Section */
+.register-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 450px;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease-in-out;
+}
+
+.form{
+  width:300px;
+}
+.register-form:hover {
+  transform: translateY(-5px);
+}
+
+/* 🔹 Form Title */
+.register-form h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* 🔹 Form Inputs */
+.register-form label {
+  display: block;
+  text-align: left;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.register-form input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  margin-bottom: 18px;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.register-form input:focus {
+  border-color: #ff4d4d;
+  box-shadow: 0 0 8px rgba(255, 77, 77, 0.4);
+}
+
+/* 🔹 Register Button */
+.register-form button {
+  width: 100%;
+  background: #ff4d4d;
+  color: white;
+  padding: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.register-form button:hover {
+  background: #e60000;
+  transform: scale(1.05);
+}
+
+.register-form button:active {
+  transform: scale(0.98);
+}
+
+/* 🔹 Response Message */
+.register-form p {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* 🔹 Mobile Responsive */
+@media (max-width: 1024px) {
+  .register-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .register-image,
+  .register-form {
+    width: 100%;
+    max-width: 500px;
+  }
+}

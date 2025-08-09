@@ -1,0 +1,75 @@
+.add-work-container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+.toggle-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.form-container {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.add-work-form input {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+}
+
+.upload-button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.work-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.work-table th, .work-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.work-table th {
+   background: #007bff;
+  color: white;
+}
+
+.table-image {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.action-button {
+    width: 40px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 5px;
+    margin: 0 5px;
+}
+
+.action-icon {
+    width: 25px;
+    height: 25px;
+}

@@ -1,0 +1,69 @@
+.gallery-container {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .gallery-header {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+  
+  .toggle-button {
+    padding: 8px 15px;
+    font-size: 14px;
+    background-color:  #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 15px;
+  }
+  
+  .upload-form {
+    margin-bottom: 20px;
+  }
+  
+  .gallery-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  .gallery-table th,
+  .gallery-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+  }
+  
+  .gallery-table img {
+    border-radius: 5px;
+  }
+  
+  
+  .action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Space between icons */
+  }
+  
+  .icon-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex; /* Ensure button shrinks to fit image */
+    align-items: center;
+    justify-content: center;
+    width: auto; /* Remove extra width */
+    height: auto; /* Remove extra height */
+  }
+  
+  .icon-btn img {
+    width: 24px; /* Adjust as needed */
+    height: auto;
+    display: block; /* Ensure no extra spacing */
+  }
+  
